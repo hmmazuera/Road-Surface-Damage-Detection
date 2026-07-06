@@ -18,7 +18,6 @@ venv/
 models/*.keras
 models/*.h5
 models/*.pth
-models/*.pt
 
 # Data
 data/raw/
