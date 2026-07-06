@@ -1,0 +1,12 @@
+train: dataset/train/images
+
+val: dataset/val/images
+
+test: dataset/test/images
+nc: 4
+
+names:
+  0: Pothole
+  1: Alligator Crack
+  2: Lateral Crack
+  3: Longitudinal Crack
